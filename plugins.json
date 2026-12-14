@@ -4,7 +4,7 @@
     {
       "id": "com.artistbus.cardbot",
       "name": "Sao 卡片监控",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "description": "Sao 卡片监控的微信机器人：群内发卡号入池，管理群控制监控、并发、删卡和兑换账号，并接收兑换成功、卡片停用和查询通道库存提醒。",
       "permissions": [
         "message.receive",
@@ -15,9 +15,10 @@
         "cvx": ">=0.4.0",
         "protocol": "onebot12+cvx1"
       },
-      "url": "https://github.com/artistbus/CVX-Plugins/releases/download/com.artistbus.cardbot-v0.1.5/com.artistbus.cardbot-0.1.5.cvxp",
-      "size": 2222449,
-      "sha256": "e52785237e0accbcb8dc1e7ab616df7efdb72e203001fa3e6161808544ba0a53"
+      "notes": "微信群页每 3 秒刷新，新启用的群和最近消息自动显示。群列表按启用顺序排列，支持点击列头按时间排序。",
+      "url": "https://github.com/artistbus/CVX-Plugins/releases/download/com.artistbus.cardbot-v0.1.6/com.artistbus.cardbot-0.1.6.cvxp",
+      "size": 2224026,
+      "sha256": "276acd8d28c5026490d671db22afd94a1778320424a4d665750f3a5327b9dacb"
     },
     {
       "id": "com.artistbus.gbot",
