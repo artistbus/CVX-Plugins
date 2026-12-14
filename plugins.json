@@ -2,6 +2,22 @@
   "schemaVersion": 1,
   "plugins": [
     {
+      "id": "com.artistbus.gbot",
+      "name": "gBot 群付款助手",
+      "version": "1.1.0",
+      "description": "沿用 gBot 的群付款、汇率、权限、账单和支付回执。",
+      "permissions": [
+        "message.receive",
+        "message.send",
+        "contact.read",
+        "room.read",
+        "room.manage"
+      ],
+      "url": "https://github.com/artistbus/CVX-Plugins/releases/download/com.artistbus.gbot-v1.1.0/com.artistbus.gbot-1.1.0.cvxp",
+      "size": 13708123,
+      "sha256": "857721bbd91c27d405dd73c5656c4a23085664e08308f2b068530925a30b5338"
+    },
+    {
       "id": "com.cvx.ai-support",
       "name": "关键词 AI 客服",
       "version": "0.4.1",
