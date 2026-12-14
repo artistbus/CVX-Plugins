@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "plugins": [
+    {
+      "id": "com.cvx.ai-support",
+      "name": "关键词 AI 客服",
+      "version": "0.4.1",
+      "description": "在指定会话中监控关键词，使用客服知识和会话上下文生成答复，并引用客户的原消息。",
+      "permissions": [
+        "message.receive",
+        "message.send",
+        "contact.read",
+        "room.read"
+      ],
+      "url": "packages/com.cvx.ai-support-0.4.1.cvxp",
+      "size": 262574,
+      "sha256": "a50bcb731b39f439e340e4c8fa13f5278eed23862508fd866d805c0403dd0093"
+    },
+    {
+      "id": "com.cvx.api-debug",
+      "name": "接口调试",
+      "version": "0.3.0",
+      "description": "查看账号能力，对照 OneBot 与 wxhook 查询结果，测试消息发送、撤回和自定义 DLL 请求。",
+      "permissions": [
+        "contact.read",
+        "room.read",
+        "message.send",
+        "room.manage"
+      ],
+      "engines": {
+        "cvx": ">=0.4.0",
+        "protocol": "onebot12+cvx1"
+      },
+      "url": "packages/com.cvx.api-debug-0.3.0.cvxp",
+      "size": 7832,
+      "sha256": "9b79cd8bd45618158d45c7354d33c21840ffcf94f71c63df2e0d3b7b8dd55bf9"
+    },
+    {
+      "id": "com.cvx.broadcast",
+      "name": "群发助手",
+      "version": "0.1.0",
+      "description": "把一条文字消息逐个发到选中的群和好友。每条之间随机停顿，连续失败会自动停止，可以随时取消。",
+      "permissions": [
+        "message.send",
+        "room.read",
+        "contact.read",
+        "task"
+      ],
+      "engines": {
+        "cvx": ">=0.4.0",
+        "protocol": "onebot12+cvx1"
+      },
+      "url": "packages/com.cvx.broadcast-0.1.0.cvxp",
+      "size": 5105,
+      "sha256": "71346a3af0056917a3ee403a2b43d72b25625f84a4abc84f627db50c8cb05abb"
+    },
+    {
+      "id": "com.cvx.chat-summary",
+      "name": "AI 群聊总结",
+      "version": "0.1.2",
+      "description": "记录选定群聊的文字，按指定时段生成议题、决定和待办。",
+      "permissions": [
+        "message.receive",
+        "room.read"
+      ],
+      "engines": {
+        "cvx": ">=0.4.4",
+        "protocol": "onebot12+cvx1"
+      },
+      "url": "packages/com.cvx.chat-summary-0.1.2.cvxp",
+      "size": 8073,
+      "sha256": "182655e4840390aa29bef89a763e661929c9e8ca4885a3df279e7a94a4e5057d"
+    }
+  ]
+}
