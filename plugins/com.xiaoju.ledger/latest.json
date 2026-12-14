@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "com.xiaoju.ledger",
+  "name": "小橘记账机器人",
+  "version": "1.2.7",
+  "url": "https://github.com/artistbus/CVX-Plugins/releases/download/com.xiaoju.ledger-v1.2.7/com.xiaoju.ledger-1.2.7.cvxp",
+  "sha256": "797a18a73d3f4e27bf7d6604f05c315f1b0869e08be969701cc79e4649cc0484",
+  "size": 2723014,
+  "notes": "",
+  "permissions": [
+    "message.receive",
+    "message.send",
+    "room.read",
+    "contact.read"
+  ],
+  "engines": {
+    "cvx": ">=0.4.0",
+    "protocol": "onebot12+cvx1"
+  }
+}

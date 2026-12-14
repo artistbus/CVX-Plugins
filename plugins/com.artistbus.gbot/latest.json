@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "com.artistbus.gbot",
+  "name": "gBot 群付款助手",
+  "version": "1.1.0",
+  "url": "https://github.com/artistbus/CVX-Plugins/releases/download/com.artistbus.gbot-v1.1.0/com.artistbus.gbot-1.1.0.cvxp",
+  "sha256": "857721bbd91c27d405dd73c5656c4a23085664e08308f2b068530925a30b5338",
+  "size": 13708123,
+  "notes": "",
+  "permissions": [
+    "message.receive",
+    "message.send",
+    "contact.read",
+    "room.read",
+    "room.manage"
+  ]
+}

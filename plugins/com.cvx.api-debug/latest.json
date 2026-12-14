@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "com.cvx.api-debug",
+  "name": "接口调试",
+  "version": "0.3.0",
+  "url": "../../packages/com.cvx.api-debug-0.3.0.cvxp",
+  "sha256": "9b79cd8bd45618158d45c7354d33c21840ffcf94f71c63df2e0d3b7b8dd55bf9",
+  "size": 7832,
+  "notes": "",
+  "permissions": [
+    "contact.read",
+    "room.read",
+    "message.send",
+    "room.manage"
+  ],
+  "engines": {
+    "cvx": ">=0.4.0",
+    "protocol": "onebot12+cvx1"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "com.cvx.ai-support",
+  "name": "关键词 AI 客服",
+  "version": "0.4.1",
+  "url": "../../packages/com.cvx.ai-support-0.4.1.cvxp",
+  "sha256": "a50bcb731b39f439e340e4c8fa13f5278eed23862508fd866d805c0403dd0093",
+  "size": 262574,
+  "notes": "",
+  "permissions": [
+    "message.receive",
+    "message.send",
+    "contact.read",
+    "room.read"
+  ]
+}

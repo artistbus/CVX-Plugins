@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "com.cvx.chat-summary",
+  "name": "AI 群聊总结",
+  "version": "0.1.2",
+  "url": "../../packages/com.cvx.chat-summary-0.1.2.cvxp",
+  "sha256": "182655e4840390aa29bef89a763e661929c9e8ca4885a3df279e7a94a4e5057d",
+  "size": 8073,
+  "notes": "",
+  "permissions": [
+    "message.receive",
+    "room.read"
+  ],
+  "engines": {
+    "cvx": ">=0.4.4",
+    "protocol": "onebot12+cvx1"
+  }
+}

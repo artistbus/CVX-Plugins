@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "com.cvx.broadcast",
+  "name": "群发助手",
+  "version": "0.1.0",
+  "url": "https://github.com/artistbus/CVX-Plugins/releases/download/com.cvx.broadcast-v0.1.0/com.cvx.broadcast-0.1.0.cvxp",
+  "sha256": "71346a3af0056917a3ee403a2b43d72b25625f84a4abc84f627db50c8cb05abb",
+  "size": 5105,
+  "notes": "",
+  "permissions": [
+    "message.send",
+    "room.read",
+    "contact.read",
+    "task"
+  ],
+  "engines": {
+    "cvx": ">=0.4.0",
+    "protocol": "onebot12+cvx1"
+  }
+}
