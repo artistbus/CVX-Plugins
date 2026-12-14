@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "com.artistbus.cardbot",
+  "name": "Sao 卡片监控",
+  "version": "0.1.5",
+  "url": "https://github.com/artistbus/CVX-Plugins/releases/download/com.artistbus.cardbot-v0.1.5/com.artistbus.cardbot-0.1.5.cvxp",
+  "sha256": "e52785237e0accbcb8dc1e7ab616df7efdb72e203001fa3e6161808544ba0a53",
+  "size": 2222449,
+  "notes": "",
+  "permissions": [
+    "message.receive",
+    "message.send",
+    "room.read"
+  ],
+  "engines": {
+    "cvx": ">=0.4.0",
+    "protocol": "onebot12+cvx1"
+  }
+}
