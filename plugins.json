@@ -70,6 +70,25 @@
       "url": "packages/com.cvx.chat-summary-0.1.2.cvxp",
       "size": 8073,
       "sha256": "182655e4840390aa29bef89a763e661929c9e8ca4885a3df279e7a94a4e5057d"
+    },
+    {
+      "id": "com.xiaoju.ledger",
+      "name": "小橘记账机器人",
+      "version": "1.2.7",
+      "description": "小橘记账机器人，支持群账单记账、账单明细查询、微信记账权限、人员分组、群发消息、微信状态查看与运行日志排查。",
+      "permissions": [
+        "message.receive",
+        "message.send",
+        "room.read",
+        "contact.read"
+      ],
+      "engines": {
+        "cvx": ">=0.4.0",
+        "protocol": "onebot12+cvx1"
+      },
+      "url": "https://github.com/artistbus/CVX-Plugins/releases/download/com.xiaoju.ledger-v1.2.7/com.xiaoju.ledger-1.2.7.cvxp",
+      "size": 2723014,
+      "sha256": "797a18a73d3f4e27bf7d6604f05c315f1b0869e08be969701cc79e4649cc0484"
     }
   ]
 }
