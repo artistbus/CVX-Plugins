@@ -107,6 +107,25 @@
       "sha256": "182655e4840390aa29bef89a763e661929c9e8ca4885a3df279e7a94a4e5057d"
     },
     {
+      "id": "com.memedabot.ledger-report",
+      "name": "记账上报",
+      "version": "0.6.0",
+      "description": "把微信群里的文字消息上报给记账服务，并把记账服务返回的回执发到群里。谁能记账、怎么记，都由记账服务决定。",
+      "permissions": [
+        "message.receive",
+        "message.send",
+        "room.read",
+        "contact.read"
+      ],
+      "engines": {
+        "cvx": ">=0.4.4",
+        "protocol": "onebot12+cvx1"
+      },
+      "url": "https://github.com/artistbus/CVX-Plugins/releases/download/com.memedabot.ledger-report-v0.6.0/com.memedabot.ledger-report-0.6.0.cvxp",
+      "size": 8542,
+      "sha256": "534d3cc04f95864c393a103452ee9f5457de00e72de010a1c04faa36d2120856"
+    },
+    {
       "id": "com.xiaoju.ledger",
       "name": "小橘记账机器人",
       "version": "1.2.7",

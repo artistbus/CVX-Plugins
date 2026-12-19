@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "com.memedabot.ledger-report",
+  "name": "记账上报",
+  "version": "0.6.0",
+  "url": "https://github.com/artistbus/CVX-Plugins/releases/download/com.memedabot.ledger-report-v0.6.0/com.memedabot.ledger-report-0.6.0.cvxp",
+  "sha256": "534d3cc04f95864c393a103452ee9f5457de00e72de010a1c04faa36d2120856",
+  "size": 8542,
+  "notes": "",
+  "permissions": [
+    "message.receive",
+    "message.send",
+    "room.read",
+    "contact.read"
+  ],
+  "engines": {
+    "cvx": ">=0.4.4",
+    "protocol": "onebot12+cvx1"
+  }
+}
